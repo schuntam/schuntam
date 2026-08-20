@@ -6,4 +6,4 @@ Mechanical Engineering undergraduate at the University of Maryland focusing on r
 -  **Software & Controls:** Python, C++, MATLAB, Arduino, Embedded Systems
 -  **Current Focus:** AI retrieval pipelines (RAG), electromechanical design, and additive manufacturing controls
 
-📫 **Connect:** [LinkedIn](www.linkedin.com/in/schuntamatsui) | [Email](mailto:schuntam@umd.edu)
+ **Connect:** [LinkedIn](www.linkedin.com/in/schuntamatsui) | [Email](mailto:schuntam@umd.edu)
